@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+
+# other stuffs
+New_folder/
+
+# Virtual environment
+venv_finance_backend/
+
+# Database file
+finance.db
+
+# OS junk
+.DS_Store
+Thumbs.db
